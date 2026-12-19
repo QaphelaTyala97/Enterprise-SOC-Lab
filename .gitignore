@@ -1,0 +1,20 @@
+# Sensitive configuration files
+*.xml
+*.key
+*.pem
+*.pfx
+*.p12
+.env
+
+# Virtual machine files
+*.vdi
+*.vmdk
+*.vbox
+*.iso
+*.ova
+
+# Private files
+Backups/
+Private/
+*.pcap
+*.pcapng
